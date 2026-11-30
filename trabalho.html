@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Trabalho · Pedro Otavio</title>
-  <meta name="description" content="Por onde passei e o que aprendi.">
+  <meta name="description" content="Por onde passei, projetos e sites que criei.">
   <script>
     try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -19,6 +19,7 @@
     <nav class="nav" aria-label="Principal">
       <a href="index.html">Início</a>
       <a href="trabalho.html" aria-current="page">Trabalho</a>
+      <a href="trabalho.html#sites">Sites</a>
       <a href="index.html#contato">Contato</a>
       <button class="theme-toggle" type="button" aria-label="Alternar tema claro/escuro"></button>
     </nav>
@@ -105,17 +106,146 @@
     </section>
 
     <section class="section">
-      <h2>Projetos paralelos</h2>
-      <!-- TODO: projetos do seu GitHub -->
+      <h2>Projetos</h2>
       <ul class="jobs">
         <li class="job">
-          <span class="when"><span class="ph">2025</span></span>
+          <span class="when">2026</span>
           <div>
-            <h3><a href="https://github.com/P3pu"><span class="ph">Nome do projeto</span></a></h3>
-            <p><span class="ph">O que é, por que fiz e o que saiu dele.</span></p>
+            <h3>Bot de prospecção de empresas</h3>
+            <p>Bot que encontra empresas de São Paulo sem site (ou só com rede social) pela Google Places API e monta a lista com mensagem pronta e link de WhatsApp. Roda sozinho num Cloudflare Worker com cron diário, teto de custo no D1 e um painel com funil, teste A/B de mensagens e acompanhamento de quem não respondeu.</p>
+            <p>Cada lead ganha uma prévia de site pública, gerada por nicho ou feita à mão para a empresa (veja abaixo).</p>
+            <ul class="tags"><li>JavaScript</li><li>Cloudflare Workers</li><li>D1/SQLite</li><li>Python</li><li>Google Places API</li></ul>
           </div>
         </li>
       </ul>
+    </section>
+
+    <section class="section section--wide" id="sites">
+      <h2>Sites</h2>
+      <div>
+        <p class="section-note">Prévias de site que criei para restaurantes e empresas de São Paulo, cada uma com a identidade, o cardápio e as fotos da casa. Clique para abrir.</p>
+        <ul class="sites">
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/fuego-celeste/" target="_blank" rel="noopener">
+            <img src="img/previas/fuego-celeste.jpg" alt="Página inicial da prévia de site da Parrillada Fuego Celeste" width="1280" height="800" loading="lazy">
+            <span class="site-name">Parrillada Fuego Celeste</span>
+            <span class="site-kind">Parrilla uruguaia · Vila Mariana</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/kenichi-sushi-mooca/" target="_blank" rel="noopener">
+            <img src="img/previas/kenichi-sushi-mooca.jpg" alt="Página inicial da prévia de site da Kenichi Sushi" width="1280" height="800" loading="lazy">
+            <span class="site-name">Kenichi Sushi</span>
+            <span class="site-kind">Japonês · Mooca</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/jacaranda-pinheiros/" target="_blank" rel="noopener">
+            <img src="img/previas/jacaranda-pinheiros.jpg" alt="Página inicial da prévia de site da Jacarandá" width="1280" height="800" loading="lazy">
+            <span class="site-name">Jacarandá</span>
+            <span class="site-kind">Restaurante · Pinheiros</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/la-crosta-forneria/" target="_blank" rel="noopener">
+            <img src="img/previas/la-crosta-forneria.jpg" alt="Página inicial da prévia de site da La Crosta Forneria" width="1280" height="800" loading="lazy">
+            <span class="site-name">La Crosta Forneria</span>
+            <span class="site-kind">Pizzaria napolitana · Perdizes</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/la-dolce-vita-mooca/" target="_blank" rel="noopener">
+            <img src="img/previas/la-dolce-vita-mooca.jpg" alt="Página inicial da prévia de site da La Dolce Vita da Elisa" width="1280" height="800" loading="lazy">
+            <span class="site-name">La Dolce Vita da Elisa</span>
+            <span class="site-kind">Italiano · Mooca</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/cadillac-bbq-mooca/" target="_blank" rel="noopener">
+            <img src="img/previas/cadillac-bbq-mooca.jpg" alt="Página inicial da prévia de site da Cadillac BBQ" width="1280" height="800" loading="lazy">
+            <span class="site-name">Cadillac BBQ</span>
+            <span class="site-kind">Barbecue · Mooca</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/manden-baoba/" target="_blank" rel="noopener">
+            <img src="img/previas/manden-baoba.jpg" alt="Página inicial da prévia de site da Manden Baobá" width="1280" height="800" loading="lazy">
+            <span class="site-name">Manden Baobá</span>
+            <span class="site-kind">Culinária africana · Vila Mariana</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/santo-mar-tatuape/" target="_blank" rel="noopener">
+            <img src="img/previas/santo-mar-tatuape.jpg" alt="Página inicial da prévia de site da Santo Mar" width="1280" height="800" loading="lazy">
+            <span class="site-name">Santo Mar</span>
+            <span class="site-kind">Frutos do mar · Tatuapé</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/tantin-bar-pinheiros/" target="_blank" rel="noopener">
+            <img src="img/previas/tantin-bar-pinheiros.jpg" alt="Página inicial da prévia de site da Tantin Bar &amp; Cozinha" width="1280" height="800" loading="lazy">
+            <span class="site-name">Tantin Bar &amp; Cozinha</span>
+            <span class="site-kind">Boteco · Pinheiros</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/poncho-verde/" target="_blank" rel="noopener">
+            <img src="img/previas/poncho-verde.jpg" alt="Página inicial da prévia de site da Poncho Verde" width="1280" height="800" loading="lazy">
+            <span class="site-name">Poncho Verde</span>
+            <span class="site-kind">Churrascaria · Butantã</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/aroma-cafe-mirante-do-vale/" target="_blank" rel="noopener">
+            <img src="img/previas/aroma-cafe-mirante-do-vale.jpg" alt="Página inicial da prévia de site da Aroma Café e Burguer" width="1280" height="800" loading="lazy">
+            <span class="site-name">Aroma Café e Burguer</span>
+            <span class="site-kind">Café e hamburgueria · Centro</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/bar-mooca/" target="_blank" rel="noopener">
+            <img src="img/previas/bar-mooca.jpg" alt="Página inicial da prévia de site da Bar Mooca" width="1280" height="800" loading="lazy">
+            <span class="site-name">Bar Mooca</span>
+            <span class="site-kind">Bar · Belenzinho</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/croma-burguers-itaquera/" target="_blank" rel="noopener">
+            <img src="img/previas/croma-burguers-itaquera.jpg" alt="Página inicial da prévia de site da Croma Burguers" width="1280" height="800" loading="lazy">
+            <span class="site-name">Croma Burguers</span>
+            <span class="site-kind">Rodízio · Itaquera</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/morada-dos-paes/" target="_blank" rel="noopener">
+            <img src="img/previas/morada-dos-paes.jpg" alt="Página inicial da prévia de site da Morada dos Pães" width="1280" height="800" loading="lazy">
+            <span class="site-name">Morada dos Pães</span>
+            <span class="site-kind">Padaria · Butantã</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/carolis-confeitaria/" target="_blank" rel="noopener">
+            <img src="img/previas/carolis-confeitaria.jpg" alt="Página inicial da prévia de site da Carolis Confeitaria" width="1280" height="800" loading="lazy">
+            <span class="site-name">Carolis Confeitaria</span>
+            <span class="site-kind">Confeitaria · Sumarezinho</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/the-house-cafe-bistro/" target="_blank" rel="noopener">
+            <img src="img/previas/the-house-cafe-bistro.jpg" alt="Página inicial da prévia de site da The House Café e Bistrô" width="1280" height="800" loading="lazy">
+            <span class="site-name">The House Café e Bistrô</span>
+            <span class="site-kind">Café · Santana</span>
+          </a>
+        </li>
+        <li class="site-card">
+          <a href="https://websites.pedrocxz.com.br/previa/grupo-essencial/" target="_blank" rel="noopener">
+            <img src="img/previas/grupo-essencial.jpg" alt="Página inicial da prévia de site da Grupo Essencial" width="1280" height="800" loading="lazy">
+            <span class="site-name">Grupo Essencial</span>
+            <span class="site-kind">Desentupidora 24h · SP</span>
+          </a>
+        </li>
+        </ul>
+      </div>
     </section>
   </main>
 
