@@ -12,7 +12,8 @@ python -m http.server 8000
 ## Arquivos
 
 - `index.html`: início (nome, frase, sobre, convicções, o que procuro, contato)
-- `trabalho.html`: experiências e projetos paralelos
+- `trabalho.html`: experiências, projetos e a grade de sites (`#sites`)
+- `img/previas/`: miniaturas das prévias de site (capturas de 1280×800)
 - `style.css`: cores (variáveis em `:root`), tipografia e layout
 - `main.js`: tema claro/escuro, relógio e animação do nome
 
